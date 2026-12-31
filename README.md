@@ -50,7 +50,17 @@ Deep blue-green glass with warm light inside.
 
 ## Install
 
-You need VS Code 1.75 or later, [Node.js](https://nodejs.org) and VS Code's `code` command. To add `code` on macOS, run **Shell Command: Install 'code' command in PATH** from the Command Palette.
+You need VS Code 1.75 or later.
+
+1. Download the `.vsix` file from the [latest release](https://github.com/apjowen/glasshouse-theme/releases/latest).
+2. In VS Code, run **Extensions: Install from VSIX...** from the Command Palette and choose the file.
+3. Run **Preferences: Color Theme** and pick **Glasshouse Day** or **Glasshouse Dusk**.
+
+To try the light, open [examples/conftest.py](examples/conftest.py) and click inside a function.
+
+### Build it yourself
+
+You need [Node.js](https://nodejs.org) and VS Code's `code` command. To add `code` on macOS, run **Shell Command: Install 'code' command in PATH** from the Command Palette.
 
 ```sh
 git clone https://github.com/apjowen/glasshouse-theme.git
@@ -58,8 +68,6 @@ cd glasshouse-theme
 npx @vscode/vsce package -o glasshouse.vsix
 code --install-extension glasshouse.vsix
 ```
-
-Then run **Preferences: Color Theme** from the Command Palette and pick **Glasshouse Day** or **Glasshouse Dusk**. To try the light, open [examples/conftest.py](examples/conftest.py) and click inside a function.
 
 ## Suggested settings
 
