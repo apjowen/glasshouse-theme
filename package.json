@@ -1,0 +1,80 @@
+{
+  "name": "glasshouse-theme",
+  "displayName": "Glasshouse",
+  "description": "Daylight and dusk themes, with a hint of amber light on the function you are working in.",
+  "version": "0.3.4",
+  "publisher": "apjowen",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/apjowen/glasshouse-theme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/apjowen/glasshouse-theme/issues"
+  },
+  "homepage": "https://github.com/apjowen/glasshouse-theme#readme",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Themes",
+    "Other"
+  ],
+  "keywords": [
+    "theme",
+    "glass",
+    "light theme",
+    "dark theme",
+    "architecture"
+  ],
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#10232A",
+    "theme": "dark"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Glasshouse Dusk",
+        "uiTheme": "vs-dark",
+        "path": "./themes/glasshouse-dusk-color-theme.json"
+      },
+      {
+        "label": "Glasshouse Day",
+        "uiTheme": "vs",
+        "path": "./themes/glasshouse-day-color-theme.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "glasshouse.toggleLight",
+        "title": "Toggle Light",
+        "category": "Glasshouse"
+      }
+    ],
+    "configuration": {
+      "title": "Glasshouse",
+      "properties": {
+        "glasshouse.style": {
+          "type": "string",
+          "enum": [
+            "light",
+            "panes",
+            "off"
+          ],
+          "default": "light",
+          "enumDescriptions": [
+            "A thin amber line and faint glow on the function you are in.",
+            "A pane of glass behind every function.",
+            "Colours only."
+          ],
+          "description": "What Glasshouse draws behind your code. Only shows with a Glasshouse theme."
+        }
+      }
+    }
+  },
+  "main": "./extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ]
+}
