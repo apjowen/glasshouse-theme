@@ -58,9 +58,20 @@ You need VS Code 1.75 or later.
 
 To try the light, open [examples/conftest.py](examples/conftest.py) and click inside a function.
 
+### From the terminal
+
+```sh
+curl -LO https://github.com/apjowen/glasshouse-theme/releases/download/v0.3.4/glasshouse-theme-0.3.4.vsix
+code --install-extension glasshouse-theme-0.3.4.vsix
+```
+
+If `code` isn't found on macOS, run **Shell Command: Install 'code' command in PATH** from the Command Palette first.
+
+To check it installed, run `code --list-extensions` and look for `apjowen.glasshouse-theme`. To switch it on, use the theme lines in [Suggested settings](#suggested-settings).
+
 ### Build it yourself
 
-You need [Node.js](https://nodejs.org) and VS Code's `code` command. To add `code` on macOS, run **Shell Command: Install 'code' command in PATH** from the Command Palette.
+You need [Node.js](https://nodejs.org) and the `code` command.
 
 ```sh
 git clone https://github.com/apjowen/glasshouse-theme.git
